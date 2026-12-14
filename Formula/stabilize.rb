@@ -1,8 +1,8 @@
 class Stabilize < Formula
   desc "Stabilize Workflow Orchestration - Agentic Parallel Workflows"
   homepage "https://github.com/rodmena-limited/stabilize"
-  url "https://files.pythonhosted.org/packages/08/0a/7e84dbf93c7567794b34340e1eaf5a7e9d657da644003200e76a0edafddf/stabilize-0.29.0.tar.gz"
-  sha256 "e5c01eb5f91354315e57f6493995317e940d006e6424866057a2037b8331f028"
+  url "https://files.pythonhosted.org/packages/93/ae/bff6a3eed7ff0e33e9647c79e41e66e369013f1c8cccd9f3de074f6bfdfa/stabilize-0.40.0.tar.gz"
+  sha256 "6e2fa5c44f74659c54e20061bd89bee91655798789c5e2325c1ae8c3b0ebddab"
   license "Apache-2.0"
 
   depends_on "python@3.12"
