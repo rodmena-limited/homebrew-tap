@@ -13,7 +13,7 @@ brew install <formula>
 
 | Formula | Description |
 |---------|-------------|
-| retunnel | Secure tunnel service to expose local servers to the internet |
+| retunnel | Give a server on your own machine a public HTTPS address |
 | issuedb | Command-line issue tracking system for software development projects |
 | scriptplan | Precise project scheduling engine with minute-level accuracy |
 
