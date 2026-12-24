@@ -1,8 +1,8 @@
 class Retunnel < Formula
-  desc "Secure tunnel service to expose local servers to the internet"
+  desc "Give a server on your own machine a public HTTPS address"
   homepage "https://retunnel.com"
-  url "https://files.pythonhosted.org/packages/b4/e5/8e0aa840243af391068c5e210d969ee33e8a48472fd1c1f6d58977ac6be1/retunnel-3.4.0.tar.gz"
-  sha256 "c876343a72da5a13082a8915ef8c5707688686c7b6671e37b4042d998b27bb56"
+  url "https://files.pythonhosted.org/packages/82/14/3ce86a60f064a84117d9d38ae502ff3e9f2a65ca5f7dc1cb649c4d4d97f0/retunnel-3.6.1.tar.gz"
+  sha256 "dc923288ec1b2e7aea8db20ff87629edb744a1495ae1a280e37b4cb4670f8e3b"
   license "MIT"
 
   depends_on "python@3.12"
